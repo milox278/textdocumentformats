@@ -1,0 +1,21 @@
+?xml version="1.0" encoding="UTF-8"?>
+<transport>
+    <vehicle type="private" id="1">
+        <name>Rower górski</name>
+        <wheels>2</wheels>
+        <fuel>Siła mięśni</fuel>
+        <maxSpeed unit="km/h">40</maxSpeed>
+    </vehicle>
+    <vehicle type="public" id="2">
+        <name>Autobus miejski</name>
+        <wheels>6</wheels>
+        <fuel>Diesel</fuel>
+        <maxSpeed unit="km/h">90</maxSpeed>
+    </vehicle>
+    <vehicle type="public" id="3">
+        <name>Pociąg Pendolino</name>
+        <wheels>32</wheels>
+        <fuel>Prąd</fuel>
+        <maxSpeed unit="km/h">250</maxSpeed>
+    </vehicle>
+</transport>

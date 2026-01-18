@@ -1,0 +1,12 @@
+{
+  "ticketId": "PKP-884210",
+  "passengerName": "Jan Nowak",
+  "departureStation": "Warszawa Centralna",
+  "arrivalStation": "Kraków Główny",
+  "departureTime": "2024-05-20T08:30:00",
+  "price": 69.90,
+  "currency": "PLN",
+  "seatNumber": 42,
+  "wagon": 5,
+  "isDiscounted": true
+}

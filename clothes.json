@@ -1,0 +1,23 @@
+,
+    {
+        "name": "Puma",
+        "founded": 1948,
+        "headquarters": "Herzogenaurach, Germany",
+        "employees": 16000,
+        "products": [
+            "Footwear",
+            "Apparel",
+            "Accessories"
+        ]
+    },
+    {
+        "name": "Gucci",
+        "founded": 1921,
+        "headquarters": "Florence, Italy",
+        "employees": 17000,
+        "products": [
+            "Luxury Goods",
+            "Clothing",
+            "Leather"
+        ]
+    }

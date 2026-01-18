@@ -1,0 +1,13 @@
+{
+  "brand": "Dell",
+  "model": "Inspiron 15",
+  "year": 2023,
+  "isTouchscreen": false,
+  "devices": [
+    "touchpad",
+    "webcam"
+  ],
+  "os": "Windows 11",
+  "weightKg": 1.85,
+  "ramGB": 16
+}

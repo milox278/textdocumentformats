@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<email>
+    <sender>jan.kowalski@przyklad.pl</sender>
+    <recipient>anna.nowak@firma.pl</recipient>
+    <subject>Spotkanie w sprawie projektu</subject>
+    <body>Cześć Anna, przesyłam zaktualizowany harmonogram prac. Proszę o potwierdzenie odbioru. Pozdrawiam, Jan.</body>
+</email>

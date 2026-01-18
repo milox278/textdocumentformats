@@ -1,0 +1,9 @@
+<smartphone brand="Apple" model="iPhone 15" releaseYear="2023">
+        <specs>
+            <screenSize unit="inch">6.1</screenSize>
+            <batteryCapacity unit="mAh">3349</batteryCapacity>
+            <storage unit="GB">128</storage>
+            <camera unit="MP">48</camera>
+        </specs>
+        <price currency="USD">799</price>
+    </smartphone>
